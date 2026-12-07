@@ -1,7 +1,7 @@
 ﻿using System.Diagnostics;
 using System.Runtime.InteropServices;
 
-namespace PluginToolbox;
+namespace Barotrauma.Py;
 
 internal static class DotnetCmd
 {

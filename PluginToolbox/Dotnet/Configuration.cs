@@ -1,4 +1,4 @@
-﻿namespace PluginToolbox;
+﻿namespace Barotrauma.Py;
 
 internal enum Configuration
 {

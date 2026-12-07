@@ -1,4 +1,4 @@
-﻿namespace PluginToolbox;
+﻿namespace Barotrauma.Py;
 
 public static class Logger
 {

@@ -1,10 +1,10 @@
-<Project>
+﻿<Project>
   <PropertyGroup>
     <!-- 
     IMPORTANT: Don't make use of special (ie: spaces / : ; , \ < > ?) (periods "." are good) and non-english characters in the ModName.
      -->    
-    <ModName>BaseMod</ModName>
-    <RepositoryURL></RepositoryURL>
+    <ModName>Python For Barotrauma</ModName>
+    <RepositoryURL>https://github.com/BigEvilGreenBean/PythonForBarotrauma</RepositoryURL>
 
     <!-- 
     Enables the use of Publicized assemblies in place of the standard Barotrauma assemblies, allowing access to members that were 
