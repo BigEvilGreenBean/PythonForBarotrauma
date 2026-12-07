@@ -1,5 +1,5 @@
-# Base Barotrauma Plugin
+# Python For Barotrauma
 
-This repository provides a base template used by most Barotrauma plugins.
-
-Documentation available at https://regalis11.github.io/BaroModDoc/Plugins/GettingStarted.html
+- Current idea:
+- Use IronPython 3 as the Python implementation
+- Other stuff
